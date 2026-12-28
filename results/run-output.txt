@@ -1,0 +1,60 @@
+datapack contextcon-synthetic-20261228-b (id omitted)
+TKT-001 first - None POL-REF-01 approve rev 0 tok 405 search_ms 905.2
+TKT-002 repeat hit 0.3176 POL-REF-01 approve rev 0 tok 486 search_ms 1242.7
+TKT-003 repeat hit 0.5537 POL-REF-01 approve rev 0 tok 486 search_ms 869.1
+TKT-004 first - None POL-LOG-02 approve rev 0 tok 461 search_ms 1035.7
+TKT-005 repeat hit 0.3932 POL-LOG-02 approve rev 0 tok 543 search_ms 879.9
+TKT-006 repeat hit 0.4199 POL-LOG-02 approve rev 0 tok 538 search_ms 1320.7
+TKT-007 first - None POL-ACC-03 approve rev 0 tok 530 search_ms 1022.2
+TKT-008 repeat hit 0.5302 POL-ACC-03 approve rev 0 tok 614 search_ms 912.6
+TKT-009 repeat hit 0.4696 POL-ACC-03 approve rev 0 tok 624 search_ms 894.4
+TKT-010 first - None POL-INV-02 approve rev 1 tok 882 search_ms 854.3
+TKT-011 repeat hit 0.4448 POL-INV-02 approve rev 0 tok 644 search_ms 1158.9
+TKT-012 repeat hit 0.4495 POL-INV-02 approve rev 0 tok 631 search_ms 837.3
+TKT-013 first - None POL-WAR-02 approve rev 1 tok 894 search_ms 917.8
+TKT-014 repeat hit 0.3481 POL-WAR-02 approve rev 0 tok 645 search_ms 1008.3
+TKT-015 repeat hit 0.3731 POL-WAR-02 approve rev 0 tok 666 search_ms 1112.1
+TKT-016 first - None POL-ORD-02 approve rev 1 tok 861 search_ms 1013.4
+TKT-017 repeat hit 0.4701 POL-ORD-02 approve rev 0 tok 651 search_ms 1056.3
+TKT-018 repeat hit 0.5936 POL-ORD-02 approve rev 0 tok 647 search_ms 922.6
+TKT-019 first - None POL-PAY-01 approve rev 1 tok 810 search_ms 766.1
+TKT-020 repeat hit 0.4887 POL-PAY-01 approve rev 0 tok 646 search_ms 2073.9
+TKT-021 repeat hit 0.4655 POL-PAY-01 approve rev 0 tok 642 search_ms 1005.5
+TKT-022 first - None POL-CPN-01 approve rev 1 tok 804 search_ms 933.9
+TKT-023 repeat hit 0.4095 POL-CPN-01 approve rev 0 tok 637 search_ms 752.9
+TKT-024 repeat hit 0.3798 POL-CPN-01 approve rev 0 tok 650 search_ms 1007.4
+TKT-025 first - None POL-RET-01 approve rev 1 tok 799 search_ms 1016.4
+TKT-026 repeat hit 0.4017 POL-RET-01 approve rev 0 tok 640 search_ms 843.3
+TKT-027 repeat hit 0.4593 POL-RET-01 approve rev 0 tok 642 search_ms 981.6
+TKT-028 first - None POL-SUB-01 approve rev 1 tok 818 search_ms 804.9
+TKT-029 repeat hit 0.438 POL-SUB-01 approve rev 0 tok 651 search_ms 884.5
+TKT-030 repeat hit 0.4568 POL-SUB-01 approve rev 0 tok 647 search_ms 842.5
+
+SUMMARY
+  tickets: 30
+  category_accuracy: 30/30
+  reuse_hit_rate_repeat: 20/20
+  qa_approve_final: 30
+  qa_reject_final: 0
+  qa_revise_events_memory: 7
+  qa_revise_events_baseline: 21
+  memory_first_avg: {'tokens': 726.4, 'steps': 7.4, 'time_ms': 1699.0}
+  memory_repeat_avg: {'tokens': 616.5, 'steps': 4.0, 'time_ms': 1030.8}
+  baseline_first_avg: {'tokens': 4302.0, 'steps': 8.4, 'time_ms': 2.31}
+  baseline_repeat_avg: {'tokens': 4521.55, 'steps': 8.4, 'time_ms': 2.36}
+  total_tokens_memory: 19594
+  total_tokens_baseline: 133451
+  total_tokens_saved_pct: 85.3
+  total_steps_memory: 154
+  total_steps_baseline: 252
+  meko_calls_total: 41
+  meko_context_search_calls: 30
+  meko_memory_add_calls: 10
+  meko_search_ms_avg: 995.9
+  meko_search_ms_min: 752.9
+  meko_search_ms_max: 2073.9
+  repeat_correct_group_hits: 20/20
+  repeat_hit_scores: [0.3176, 0.5537, 0.3932, 0.4199, 0.5302, 0.4696, 0.4448, 0.4495, 0.3481, 0.3731, 0.4701, 0.5936, 0.4887, 0.4655, 0.4095, 0.3798, 0.4017, 0.4593, 0.438, 0.4568]
+  stored_records: 10
+  llm_tokens: 查不到（agent为规则模拟，无真LLM调用；tokens为ceil(字符/2)计量）
+written results/results-real-meko.json
